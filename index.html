@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Onda da Bala - Festa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #ff0055;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .card {
+      background: #111;
+      margin: 20px auto;
+      padding: 30px 20px;
+      max-width: 400px;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(255,0,85,0.3);
+    }
+    .card h2 {
+      margin-bottom: 20px;
+      color: #ff0055;
+    }
+    .price {
+      font-size: 1.4rem;
+      margin: 10px 0;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #00ffcc;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 30px;
+      background: #ff0055;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover {
+      background: #ff3377;
+      transform: scale(1.05);
+    }
+    footer {
+      margin: 40px 20px 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔥 ONDA DA BALA 🔥</h1>
+    <p>A festa que vai abalar tudo – vem que vem!</p>
+  </header>
+
+  <div class="card">
+    <h2>Ingressos</h2>
+    <p class="price">👩 Mulher: <span class="highlight">FREE</span></p>
+    <p class="price">👨 Homem: <span class="highlight">R$ 10,00</span></p>
+    <p id="comprar" class="highlight">Pagamento via PIX</p>
+    <p>🔑 Chave PIX:</p>
+    <input type="text" id="pixKey" value="(14) 99719-9046" readonly style="padding:10px; width:90%; max-width:260px; border-radius:8px; border:none; text-align:center;" />
+    <br />
+    <button onclick="copyPix()" style="margin-top:10px; padding:10px 20px; border:none; border-radius:20px; background:#00ffcc; color:#000; font-weight:bold; cursor:pointer;">Copiar chave PIX</button>
+    <p>👤 Maria Eduarda</p>
+    <p>💳 Mercado Pago</p>
+    <p style="margin-top:15px; font-size:0.95rem;">
+      ⚠️ Antes de tudo, mande suas informações para os números abaixo.<br />
+      Depois, envie seu comprovante de pagamento.<br />
+      ❗ Se acontecer algum erro, chame <strong>14 99735-0511</strong>.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Informações</h2>
+    <p>📲 Compras e informações pelo WhatsApp</p>
+    <p>📞 (14) 99613-4410</p>
+    <p>📞 (14) 98841-4828</p>
+    <p class="highlight">Chame agora para adquirir!</p>
+    <a class="btn" href="https://chat.whatsapp.com/BGOCznqlLjo5soM7Uw07me?mode=gi_t" target="_blank">Entrar no grupo do WhatsApp</a>
+  </div>
+
+  <footer>
+    <p>📅 Dia 21 de Fevereiro</p>
+    <p>Onda da Bala © 2026 • Vem que vem 🚀</p>
+  </footer>
+<script>
+  function copyPix() {
+    const pixInput = document.getElementById('pixKey');
+    pixInput.select();
+    pixInput.setSelectionRange(0, 99999);
+    document.execCommand('copy');
+    alert('Chave PIX copiada com sucesso!');
+  }
+</script>
+</body>
+</html>
